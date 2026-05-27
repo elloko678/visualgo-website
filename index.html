@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VisualGo — Visor universal de archivos para Android</title>
+<meta name="description" content="VisualGo: visor universal para Android. PDF, imágenes, vídeo, audio, Word, Excel y PowerPoint. Edita texto. 100% privado, sin anuncios." />
+<style>
+  :root {
+    --primary: #2F6BFF;
+    --secondary: #6D35F4;
+    --bg: #F8FAFC;
+    --text: #0F172A;
+    --muted: #64748B;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+  }
+  header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #fff;
+    padding: 64px 24px;
+    text-align: center;
+  }
+  header h1 { font-size: 2.6rem; margin: 0 0 12px; }
+  header p { font-size: 1.15rem; opacity: .92; max-width: 640px; margin: 0 auto; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 24px 64px; }
+  h2 { color: var(--primary); margin-top: 40px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 18px; }
+  .card { background: #fff; border-radius: 14px; padding: 18px; box-shadow: 0 1px 3px rgba(15,23,42,.06); }
+  .card h3 { margin: 0 0 6px; color: var(--primary); font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { background: #0F172A; color: #cbd5e1; text-align: center; padding: 24px; font-size: .9rem; }
+  footer a { color: #93c5fd; text-decoration: none; }
+  .badge {
+    display: inline-block; margin-top: 18px; padding: 10px 22px;
+    background: rgba(255,255,255,.18); border-radius: 999px;
+    color: #fff; text-decoration: none; font-weight: 600;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>VisualGo</h1>
+    <p>Visor universal para Android: PDF, imágenes, vídeo, audio, Word, Excel, PowerPoint y texto editable. 100 % privado, sin anuncios.</p>
+    <a class="badge" href="privacy.html">Política de privacidad</a>
+  </header>
+
+  <main>
+    <h2>Qué hace VisualGo</h2>
+    <div class="grid">
+      <div class="card"><h3>Visor universal</h3><p>PDF, imágenes, vídeo, audio y documentos Office en una sola app.</p></div>
+      <div class="card"><h3>Edición de texto</h3><p>Edita y guarda txt, md, csv, json, xml y código fuente.</p></div>
+      <div class="card"><h3>Office sin paquetes pesados</h3><p>Lee docx, xlsx y pptx con un parser propio ligero.</p></div>
+      <div class="card"><h3>100 % privado</h3><p>Tus archivos no salen del dispositivo. Sin anuncios ni rastreo.</p></div>
+    </div>
+
+    <h2>Suscripción</h2>
+    <p>
+      VisualGo ofrece <strong>7 días de prueba gratis</strong> y luego <strong>0,99 € / año</strong>,
+      o pago único de <strong>4,99 €</strong> para acceso de por vida. Las suscripciones se gestionan desde tu cuenta de Google Play.
+    </p>
+
+    <h2>Soporte</h2>
+    <p>Escríbenos a <a href="mailto:soporte@valkyronstudios.com">soporte@valkyronstudios.com</a> o desde la pantalla «Sugerencias y errores» de la app.</p>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Valkyron Studios ·
+    <a href="privacy.html">Privacidad</a>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
